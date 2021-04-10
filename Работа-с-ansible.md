@@ -23,7 +23,7 @@ ansible vault https://itdraft.ru/2021/03/26/hranim-sekrety-ansible-v-hashicorp-v
  * test
  * prod
 
-как сейчас использую
+как сейчас использую  
  [control]  
  * node1
  * node2
