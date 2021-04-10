@@ -24,17 +24,17 @@ ansible vault https://itdraft.ru/2021/03/26/hranim-sekrety-ansible-v-hashicorp-v
  * prod
 
 как сейчас использую
- [control]
- node1
- node2
- node3
- [compute]
- node4
- node5
- node6
- [all:children]
- control
- compute
+ [control]  
+ * node1
+ * node2
+ * node3  
+ [compute]  
+ * node4
+ * node5
+ * node6  
+ [all:children]  
+ * control
+ * compute
 
 
 
