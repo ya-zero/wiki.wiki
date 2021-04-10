@@ -42,3 +42,7 @@ ansible-inventory --graph --vars
 
 Manage Multistage Environments  
 https://github.com/Valian/ansible-multienv-base
+
+
+стратегия тестирования  
+https://docs.ansible.com/ansible/latest/reference_appendices/test_strategies.html
