@@ -40,4 +40,5 @@ ansible-inventory --graph --vars
  * compute
 
 
-
+Manage Multistage Environments  
+https://github.com/Valian/ansible-multienv-base
