@@ -9,7 +9,10 @@ ansible vault https://itdraft.ru/2021/03/26/hranim-sekrety-ansible-v-hashicorp-v
 
 1.  Наследование групп  (к примеру environment  prod,dev,test)
 
-желаемая  
+желаемая   
+```
+ansible-inventory --graph --vars
+```
  [server:children]  
  * host1
  * host2
