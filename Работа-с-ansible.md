@@ -11,9 +11,9 @@ ansible vault https://itdraft.ru/2021/03/26/hranim-sekrety-ansible-v-hashicorp-v
 
 желаемая 
  [server:children]
- host1
- host2
- region
+ * host1
+ * host2
+ * region
  [region:children]
  dc1
  dc2
