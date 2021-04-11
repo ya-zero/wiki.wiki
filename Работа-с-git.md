@@ -43,3 +43,7 @@ git push -u origin --tags
 
 Если хотите использовать перебазирование при получении изменений: git config --global pull.rebase "true"
 ```
+
+git merge  (история коммитов из ветки разработки переходит в ветку мастер)  
+git rebase история изменений пакуется в один commit  
+https://habr.com/ru/post/432420/
