@@ -35,3 +35,11 @@ git remote add origin git@gitlab.local:root/test.git
 git push -u origin --all
 git push -u origin --tags
 ```
+
+```
+Начиная с версии 2.27, команда git pull выдаёт предупреждение, если настройка pull.rebase не установлена. Git будет выводить это предупреждение каждый раз пока настройка не будет установлена.
+
+Если хотите использовать поведение Git по умолчанию (простое смещение вперёд если возможно — иначе создание коммита слияния): git config --global pull.rebase "false"
+
+Если хотите использовать перебазирование при получении изменений: git config --global pull.rebase "true"
+```
