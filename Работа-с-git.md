@@ -47,3 +47,8 @@ git push -u origin --tags
 git merge  (история коммитов из ветки разработки переходит в ветку мастер)  
 git rebase история изменений пакуется в один commit  
 https://habr.com/ru/post/432420/
+
+
+
+testing stratagi  
+https://docs.ansible.com/ansible/latest/reference_appendices/test_strategies.html
