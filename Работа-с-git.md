@@ -52,3 +52,9 @@ https://habr.com/ru/post/432420/
 
 testing stratagi  
 https://docs.ansible.com/ansible/latest/reference_appendices/test_strategies.html
+
+
+
+
+multi env  
+https://github.com/Valian/ansible-multienv-base
