@@ -1,0 +1,6 @@
+kubectl set image deployment/app  k8sphp=yazerohub/my_flask_app:v1 -record
+kubectl rollout status deployment/app   статус обновления
+kubectl rollout history deployment/app   история обновления
+kubectl rollout undo deployment/app   вернуться на предыдущую обновления
+kubectl rollout undo deployment/app --to-version=2   вернуться на указанную версию обновления
+kubectl rollout restart deployment/app   передеплоить текущую обновления
