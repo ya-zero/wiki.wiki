@@ -3,6 +3,9 @@ doc
 https://github.com/tnaganawa/tungstenfabric-docs/blob/master/TungstenFabricKnowledgeBase.md#vrouter-ml2-plugin
 https://github.com/tnaganawa/tungstenfabric-docs/blob/master/TungstenFabricPrimer.md#2-tungstenfabric-up-and-running
 
+блог по openstack contrail
+https://iosonounrouter.wordpress.com/2020/12/21/using-a-virtual-machine-as-a-dpdk-compute-node/
+
 api 
 https://github.com/tnaganawa?tab=repositories
 
