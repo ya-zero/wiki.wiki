@@ -15,6 +15,9 @@ https://github.com/tungstenfabric/tf-neutron-plugin
 manual deploy contrail-neutron-module
 https://opendev.org/x/networking-opencontrail/src/branch/stable/train/doc/source/installation.rst
 
+manual deploy contrail-neutron-module ОТ ДЖУНИПЕР
+https://github.com/Juniper/contrail-server-manager/wiki/Manually-provisioning-contrail-networking-docker-container-package
+
 
 jira
 https://jira.tungsten.io/browse/TFF-3?jql=text%20~%20%22ubuntu%2020%22
