@@ -1,3 +1,11 @@
+15 вещей, которые вы должны знать об Ansible
+vault
+https://habr.com/ru/post/306998/
+
+Основы Ansible, без которых ваши плейбуки — комок слипшихся макарон
+https://habr.com/ru/post/508762/
+
+
 ```bash
 ansible -i invetnory/   site.yml  --limit compute -C
 ```
