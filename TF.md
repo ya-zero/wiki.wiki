@@ -8,3 +8,7 @@ https://github.com/NicoPANW/Contrail_Cookbook/blob/master/docs/index.md#ecmp-has
 
 neutron plugin
 https://github.com/tungstenfabric/tf-neutron-plugin
+
+manual deploy contrail-neutron-module
+https://opendev.org/x/networking-opencontrail/src/branch/stable/train/doc/source/installation.rst
+
