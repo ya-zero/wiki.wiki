@@ -1,6 +1,7 @@
 https://habr.com/ru/company/vk/blog/267595/
 https://git-scm.com/book/ru/v2/Инструменты-Git-Выбор-ревизии
 https://stackoverflow.com/questions/9834689/how-do-i-see-the-differences-between-two-branches
+https://githowto.com/ru/aliases
 
 
 Потребовалось  одновременно продублировать код в два репозитория (а может и три)  
