@@ -1,0 +1,1 @@
+https://www.adminz.in/2015/01/openstack-auto-evacuation-script.html
