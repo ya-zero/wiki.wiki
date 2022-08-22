@@ -6,3 +6,6 @@ https://discuss.hashicorp.com/t/using-terraform-remote-state-over-common-data-fi
 
 create tenant terraform
 https://github.com/AmpereComputing/terraform-openstack-tenant/blob/master/role_assignment.tf
+
+ansible + terraform
+https://habr.com/ru/company/southbridge/blog/525810/
