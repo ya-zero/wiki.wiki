@@ -10,3 +10,8 @@ https://raymii.org/s/tutorials/Automating_Openstack_with_Cloud_init_run_a_script
 http://www.panticz.de/index.php/openstack/octavia/fix-octavia-amphora-lb
 
 http://www.panticz.de/index.php/openstack/octavia
+
+
+###  how to install openstacl kolla-ansible
+
+https://ssup2.github.io/record/OpenStack_Stein_설치_Kolla-Ansible_Ubuntu_18.04_ODROID-H2_Cluster/#8-octavia-인증서-설정
