@@ -9,3 +9,7 @@ kubectl rollout restart deployment/app   передеплоить текущую
 
 ### Kubernetes: почему так важно настроить управление ресурсами системы?
 https://habr.com/ru/company/nixys/blog/480072/
+
+
+### kubeconfig
+https://serverascode.com/2020/06/02/kubernetes-tips-and-tricks.html
