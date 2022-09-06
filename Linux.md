@@ -17,3 +17,9 @@ https://stackoverflow.com/questions/43640193/haproxy-domain-subdomain-acl-rule
 
 https://www.haproxy.com/documentation/hapee/latest/configuration/acls/syntax/#
 
+https://www.haproxy.com/documentation/hapee/latest/security/authentication/basic-authentication/
+
+https://www.haproxy.com/documentation/hapee/1-8r2/onepage/
+
+
+
