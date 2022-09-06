@@ -28,3 +28,5 @@ https://blog.entrostat.com/routing-multiple-domains-using-haproxy-http-and-https
 ### bash 
 https://dev.to/argherna/bash-functions-and-aliases-for-the-beginning-docker-developer-d4
 
+### bash one line
+http://www.compciv.org/unix-tools/
