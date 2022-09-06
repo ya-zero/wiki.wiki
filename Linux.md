@@ -4,5 +4,16 @@ https://github.com/hifis-net/ansible-role-keepalived
  keepalive ansible role
 https://github.com/evrardjp/ansible-keepalived
 
- красочные доки
+  доки в картинках
 https://firstvds.ru/habrahabr/evans_11.pdf
+
+
+###  haproxy
+https://sudomakeinstall.com/uncategorized/ceph-radosgw-nginx-tengine-apache-and-now-civetweb
+
+https://d2c.io/ru/article/how-to/haproxy-basic-ru
+
+https://stackoverflow.com/questions/43640193/haproxy-domain-subdomain-acl-rule
+
+https://www.haproxy.com/documentation/hapee/latest/configuration/acls/syntax/#
+
