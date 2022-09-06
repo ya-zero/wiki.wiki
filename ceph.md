@@ -37,3 +37,13 @@ https://indico.cern.ch/event/588794/contributions/2374222/attachments/1383112/21
 ### ceph howto all command 
 https://wiki.skytech.dk/mediawiki/index.php/Ceph_-_howto,_rbd,_lvm,_cluster#Use_existing_ssd_and_hdd_pools_in_Luminous.2B
 
+
+
+### test ssd for journal
+https://www.sebastien-han.fr/blog/2014/10/10/ceph-how-to-test-if-your-ssd-is-suitable-as-a-journal-device/
+
+
+### long story about ceph   / performance latency ssd hdd
+https://flyingcircus.io/blog/ceph-performance-learnings-long-read/
+
+https://blog.okami.dev/ceph-etcd-and-the-sync-hole/
