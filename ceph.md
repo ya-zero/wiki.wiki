@@ -16,3 +16,24 @@ https://www.qworqs.com/2017/08/10/bcache-how-to-setup/
 
 ###  создание пулов на базе crush_rule
 https://www.andreyus.com/cache-na-ssd-v-ceph/#more-8934
+
+### tune conf ceph
+https://support.huaweicloud.com/intl/en-us/tngg-kunpengsdss/kunpengcephblock_05_0013.html
+
+https://cdmana.com/2021/04/20210411164240443h.html
+
+### deep scrub high load
+https://www.disk91.com/2020/technology/openstack/ceph-deep-scrubbing-and-i-o-saturation/
+
+
+### perfomance all flash cluster
+https://www.micron.com/-/media/client/global/documents/products/other-documents/micron_9300_and_red_hat_ceph_reference_architecture.pdf
+
+
+### ceph from cern 
+https://indico.cern.ch/event/588794/contributions/2374222/attachments/1383112/2103509/Configuring_Ceph.pdf
+
+
+### ceph howto all command 
+https://wiki.skytech.dk/mediawiki/index.php/Ceph_-_howto,_rbd,_lvm,_cluster#Use_existing_ssd_and_hdd_pools_in_Luminous.2B
+
