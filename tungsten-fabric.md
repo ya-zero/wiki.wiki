@@ -17,3 +17,6 @@ https://github.com/Juniper/contrail-ansible-deployer/wiki/Contrail-with-Openstac
 ### add  remove  nodes for contrail
 
 https://github.com/Juniper/contrail-ansible-deployer/wiki/Adding-a-new-compute-node-to-an-already-existing-contrail-openstack-cluster
+
+### Cassandra Maintenance Scripts
+https://github.com/robric/wiki-contrail-controller/blob/master/Cassandra-maintenance-scripts-used-by-contrail-nodemgr-for-controller-and-analyticsdb-containers.md
