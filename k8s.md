@@ -13,3 +13,7 @@ https://habr.com/ru/company/nixys/blog/480072/
 
 ### kubeconfig
 https://serverascode.com/2020/06/02/kubernetes-tips-and-tricks.html
+
+
+### event мониторинг
+https://mcs.mail.ru/blog/monitoring-events-in-kubernetes-4-free-tools
