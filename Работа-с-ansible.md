@@ -89,3 +89,8 @@ https://www.educba.com/ansible-environment-variables
 
 ## vault
 https://itsecforu.ru/2019/08/26/%F0%9F%92%BD-%D1%88%D0%BF%D0%B0%D1%80%D0%B3%D0%B0%D0%BB%D0%BA%D0%B0-ansible-vault-%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BE%D1%87%D0%BD%D0%BE%D0%B5-%D1%80%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82/
+
+
+
+## multi env
+https://rock-it.pl/managing-multiple-environments-with-ansible-best-practices/ (https://github.com/Valian/ansible-multienv-base/tree/master/tasks)
