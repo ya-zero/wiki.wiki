@@ -20,3 +20,6 @@ https://github.com/Juniper/contrail-ansible-deployer/wiki/Adding-a-new-compute-n
 
 ### Cassandra Maintenance Scripts
 https://github.com/robric/wiki-contrail-controller/blob/master/Cassandra-maintenance-scripts-used-by-contrail-nodemgr-for-controller-and-analyticsdb-containers.md
+
+### vrouter cli
+https://github.com/Juniper/contrail-controller/wiki/A-guide-to-'vRouter'-command-line-utilities-(work-in-progress)
