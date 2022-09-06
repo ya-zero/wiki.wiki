@@ -31,3 +31,14 @@ https://github.com/Juniper/contrail-controller/wiki/A-guide-to-'vRouter'-command
 
 ###  blog about contrail 
 https://iosonounrouter.wordpress.com/2020/12/14/contrail-providing-seamless-virtual-networking-to-openstack-and-kubernetes-clusters/
+
+
+### trubleshuting
+
+https://docs.mirantis.com/mcp/q4-18/mcp-operations-guide/tshooting/tshoot-contrail/tshoot-os-oc/tshoot-connection-contrail/check_vhost_interface.html
+
+https://docs.mirantis.com/mcp/q4-18/mcp-operations-guide/tshooting/tshoot-contrail/tshoot-os-oc/compute-checksum-errors.html
+
+https://community.juniper.net/browse/blogs/blogviewer?blogkey=95ba2edf-0f52-4b71-8b70-3edcd2bea248
+
+
