@@ -1,4 +1,8 @@
 
+###  configure contrail
+
+https://github.com/hartmutschroeder/contrailandrhosp10
+
 ### haproxy for webui
 
 https://github.com/Juniper/contrail-web-core/wiki/haproxy-configuration-for-contrail-webui
