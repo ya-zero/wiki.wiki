@@ -23,3 +23,7 @@ https://github.com/robric/wiki-contrail-controller/blob/master/Cassandra-mainten
 
 ### vrouter cli
 https://github.com/Juniper/contrail-controller/wiki/A-guide-to-'vRouter'-command-line-utilities-(work-in-progress)
+
+
+###  blog about contrail 
+https://iosonounrouter.wordpress.com/2020/12/14/contrail-providing-seamless-virtual-networking-to-openstack-and-kubernetes-clusters/
