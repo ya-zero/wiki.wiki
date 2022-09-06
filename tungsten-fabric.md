@@ -33,9 +33,10 @@ https://github.com/robric/wiki-contrail-controller/blob/master/Cassandra-mainten
 https://github.com/Juniper/contrail-controller/wiki/A-guide-to-'vRouter'-command-line-utilities-(work-in-progress)
 
 
-###  blog about contrail 
+###  blog about contrail  and openstack
 https://iosonounrouter.wordpress.com/2020/12/14/contrail-providing-seamless-virtual-networking-to-openstack-and-kubernetes-clusters/
 
+https://serverascode.com/
 
 ### trubleshuting
 
