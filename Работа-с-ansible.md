@@ -85,6 +85,8 @@ https://www.educba.com/ansible-vault/
 https://www.educba.com/ansible-lookup/
 
 https://www.educba.com/ansible-environment-variables
+# loop
+https://medium.com/opsops/creating-list-in-loop-in-ansible-6924e71488ad
 
 
 ## vault
