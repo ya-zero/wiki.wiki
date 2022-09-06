@@ -18,6 +18,10 @@ https://www.juniper.net/documentation/en_US/release-independent/contrail/topics/
 
 https://github.com/Juniper/contrail-ansible-deployer/wiki/Contrail-with-Openstack-Kolla
 
+
+https://github.com/tungstenfabric/website/blob/master/Tungsten-Fabric-Centos-one-line-install-on-k8s.md
+
+
 ### add  remove  nodes for contrail
 
 https://github.com/Juniper/contrail-ansible-deployer/wiki/Adding-a-new-compute-node-to-an-already-existing-contrail-openstack-cluster
