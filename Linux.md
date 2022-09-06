@@ -25,3 +25,6 @@ https://www.haproxy.com/documentation/hapee/latest/configuration/acls/syntax/
 
 https://blog.entrostat.com/routing-multiple-domains-using-haproxy-http-and-https-ssl/
 
+### bash 
+https://dev.to/argherna/bash-functions-and-aliases-for-the-beginning-docker-developer-d4
+
