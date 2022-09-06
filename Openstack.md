@@ -15,3 +15,7 @@ http://www.panticz.de/index.php/openstack/octavia
 ###  how to install openstacl kolla-ansible
 
 https://ssup2.github.io/record/OpenStack_Stein_설치_Kolla-Ansible_Ubuntu_18.04_ODROID-H2_Cluster/#8-octavia-인증서-설정
+
+
+### dashboard all variables
+https://docs.openstack.org/newton/config-reference/dashboard/config-options.html
