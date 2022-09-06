@@ -29,6 +29,9 @@ https://www.disk91.com/2020/technology/openstack/ceph-deep-scrubbing-and-i-o-sat
 ### perfomance all flash cluster
 https://www.micron.com/-/media/client/global/documents/products/other-documents/micron_9300_and_red_hat_ceph_reference_architecture.pdf
 
+https://flashmemorysummit.com/English/Collaterals/Proceedings/2018/20180807_INVT-101A-1_Meredith.pdf
+
+https://russianblogs.com/article/77241647798/
 
 ### ceph from cern 
 https://indico.cern.ch/event/588794/contributions/2374222/attachments/1383112/2103509/Configuring_Ceph.pdf
@@ -47,3 +50,6 @@ https://www.sebastien-han.fr/blog/2014/10/10/ceph-how-to-test-if-your-ssd-is-sui
 https://flyingcircus.io/blog/ceph-performance-learnings-long-read/
 
 https://blog.okami.dev/ceph-etcd-and-the-sync-hole/
+
+### tune mon perfomance 
+https://support.huaweicloud.com/intl/en-us/trouble-kunpengsdss/kunpengsdss_09_0015.html#section1
