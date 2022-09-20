@@ -46,4 +46,6 @@ https://docs.mirantis.com/mcp/q4-18/mcp-operations-guide/tshooting/tshoot-contra
 
 https://community.juniper.net/browse/blogs/blogviewer?blogkey=95ba2edf-0f52-4b71-8b70-3edcd2bea248
 
+### monitoring
 
+https://github.com/tnaganawa/tungstenfabric-efk-flow-log
