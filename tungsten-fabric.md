@@ -49,3 +49,6 @@ https://community.juniper.net/browse/blogs/blogviewer?blogkey=95ba2edf-0f52-4b71
 ### monitoring
 
 https://github.com/tnaganawa/tungstenfabric-efk-flow-log
+
+### sdn how to flow packet
+https://github.com/robric/wiki-contrail-controller/blob/master/Flow-processing.md
