@@ -19,3 +19,7 @@ https://ssup2.github.io/record/OpenStack_Stein_설치_Kolla-Ansible_Ubuntu_18.04
 
 ### dashboard all variables
 https://docs.openstack.org/newton/config-reference/dashboard/config-options.html
+
+
+### ssd/iscsi  tier  zero data
+https://access.redhat.com/documentation/en-us/red_hat_hyperconverged_infrastructure_for_virtualization/1.7/html/maintaining_red_hat_hyperconverged_infrastructure_for_virtualization/task-freeing-space-on-thinp-logical-volumes-using-fstrim
